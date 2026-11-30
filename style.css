@@ -4006,3 +4006,24 @@ body#top #clients .nw-client-wide-brand-art img {
   body#top #book .contact-layout,
   html.phone-view body#top #book .contact-layout { margin-top:18px !important; }
 }
+
+/* Standalone Pixar / 3D tutorial: responsive inline landscape player. */
+#pixar-3d-tutorial{scroll-margin-top:120px;border-top:1px solid #ffffff18}
+#pixar-3d-tutorial .nw-tutorial-layout{max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);align-items:center}
+#pixar-3d-tutorial .nw-tutorial-copy,#pixar-3d-tutorial .nw-tutorial-media{min-width:0}
+#pixar-3d-tutorial h2{margin:0 0 24px;line-height:1.1;letter-spacing:-.045em;text-wrap:balance}
+#pixar-3d-tutorial h2 span{color:var(--lime)}
+#pixar-3d-tutorial .underline{margin-bottom:28px}
+#pixar-3d-tutorial .nw-tutorial-copy p{margin:0 0 24px;color:var(--muted);font-size:1rem;line-height:1.75}
+#pixar-3d-tutorial .nw-service-tags{margin:0}
+#pixar-3d-tutorial .nw-service-tags b{font-size:.75rem;letter-spacing:.025em;line-height:1.5}
+#pixar-3d-tutorial .nw-tutorial-media{width:100%;max-width:580px;margin:0;justify-self:center}
+#pixar-3d-tutorial figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px;color:#c3c8c7;font-size:.75rem;line-height:1.5}
+#pixar-3d-tutorial figcaption span:first-child{font-weight:700;letter-spacing:.09em}
+#pixar-3d-tutorial .nw-tutorial-player{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border:1px solid #ffffff30;border-radius:16px;background:#11171c}
+#pixar-3d-tutorial .nw-tutorial-direct{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:var(--lime);font-size:.875rem;line-height:1.5;text-decoration:none}
+#pixar-3d-tutorial .nw-tutorial-direct:hover{text-decoration:underline;text-underline-offset:4px}
+#pixar-3d-tutorial .nw-tutorial-player:focus-visible,#pixar-3d-tutorial .nw-tutorial-direct:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+@media(max-width:1000px){#pixar-3d-tutorial .nw-tutorial-layout{grid-template-columns:minmax(0,720px);justify-content:center;gap:30px}#pixar-3d-tutorial .nw-tutorial-media{max-width:620px}}
+@media(max-width:480px){#pixar-3d-tutorial .nw-tutorial-player{border-radius:13px}}
+html.phone-view #pixar-3d-tutorial .nw-tutorial-layout{grid-template-columns:minmax(0,1fr);gap:28px}
