@@ -24,7 +24,7 @@
 <meta content="Nathaniel Oclares profile photo with the label CREATIVE VIDEO EDITOR" name="twitter:image:alt"/>
 <link href="https://nathaniel-creative-portfolio.onrender.com/assets/nathaniel-oclares-creative-video-editor-20260929.png" rel="image_src"/>
 <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2317191b'/%3E%3Cpath d='M15 45V19l18 26V19M40 19h11v26H40' fill='none' stroke='%231cff16' stroke-width='5'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
-<link href="style.css?v=20261130-pixar-tutorial-1" rel="stylesheet"/>
+<link href="style.css?v=20261130-pixar-tutorial-tabs-2" rel="stylesheet"/>
 <style>
 .contact::before,
 .contact:before {
@@ -251,19 +251,45 @@ html.phone-view #ai-video-automation .nw-workflow-layout{grid-template-columns:m
   <div class="nw-tutorial-layout">
     <div class="nw-tutorial-copy">
       <span class="kicker">BEHIND THE WORK &middot; 3D ANIMATION</span>
-      <h2 id="pixar-3d-tutorial-title">Pixar / 3D <span>Tutorial</span></h2>
+      <h2 id="pixar-3d-tutorial-title">Pixar / 3D <span>Tutorials</span></h2>
       <span class="underline" aria-hidden="true"></span>
-      <p id="pixar-tutorial-description">See how I turn original references into a Pixar-inspired 3D ad. This two-minute walkthrough follows a Wise Cleaner car-shampoo story, from character consistency and storyboarding to motion, branding, sound, and final export.</p>
-      <div class="nw-service-tags" aria-label="Tutorial topics"><b>Storyboarding</b><b>Character Consistency</b><b>3D Animation</b><b>Brand Accuracy</b></div>
+      <div class="nw-tutorial-details" id="pixar-tutorial-ad-copy" data-tutorial-copy="ad">
+        <h3>3D Ad Tutorial</h3>
+        <p id="pixar-tutorial-description">See how I turn original references into a Pixar-inspired 3D ad. This two-minute walkthrough follows a Wise Cleaner car-shampoo story, from character consistency and storyboarding to motion, branding, sound, and final export.</p>
+        <div class="nw-service-tags" aria-label="3D tutorial topics"><b>Storyboarding</b><b>Character Consistency</b><b>3D Animation</b><b>Brand Accuracy</b></div>
+      </div>
+      <div class="nw-tutorial-details" id="pixar-tutorial-magnific-copy" data-tutorial-copy="magnific" hidden>
+        <h3>Inside Magnific Spaces</h3>
+        <p id="pixar-magnific-description">Follow a narrated walkthrough of the JEM AI AVATAR laundry-restock workflow in Magnific Spaces, from reference images and product cleanup to storyboarding, video generation, review, and voice and audio mixing.</p>
+        <div class="nw-service-tags" aria-label="Magnific tutorial topics"><b>Magnific Spaces</b><b>Reference Images</b><b>Storyboarding</b><b>Voice &amp; Audio</b></div>
+      </div>
     </div>
-    <figure class="nw-tutorial-media">
-      <figcaption id="pixar-tutorial-meta"><span>FROM REFERENCES TO FINAL EXPORT</span><span>2 min &middot; 9 steps</span></figcaption>
-      <video class="nw-tutorial-player" controls playsinline preload="metadata" width="1280" height="720" poster="assets/tutorials/pixar-3d-tutorial-poster.jpg" aria-label="Watch the Pixar-inspired 3D ad production tutorial" aria-describedby="pixar-tutorial-description pixar-tutorial-meta">
-        <source src="assets/tutorials/pixar-3d-tutorial.mp4" type="video/mp4">
-        Your browser does not support embedded video. <a href="assets/tutorials/pixar-3d-tutorial.mp4">Open the Pixar / 3D tutorial</a>.
-      </video>
-      <a class="nw-tutorial-direct" href="assets/tutorials/pixar-3d-tutorial.mp4" target="_blank" rel="noopener noreferrer">Open tutorial in a new tab</a>
-    </figure>
+    <div class="nw-tutorial-media">
+      <div class="nw-tutorial-tabs" role="tablist" aria-label="Choose a production tutorial">
+        <button type="button" role="tab" id="pixar-tutorial-ad-tab" aria-controls="pixar-tutorial-ad-panel" aria-selected="true" data-tutorial="ad">3D Ad Tutorial</button>
+        <button type="button" role="tab" id="pixar-tutorial-magnific-tab" aria-controls="pixar-tutorial-magnific-panel" aria-selected="false" tabindex="-1" data-tutorial="magnific">Magnific Spaces</button>
+      </div>
+      <div id="pixar-tutorial-ad-panel" role="tabpanel" aria-labelledby="pixar-tutorial-ad-tab" aria-describedby="pixar-tutorial-description">
+        <figure>
+          <figcaption id="pixar-tutorial-meta"><span>FROM REFERENCES TO FINAL EXPORT</span><span>2 min &middot; 9 steps</span></figcaption>
+          <video class="nw-tutorial-player" controls playsinline preload="metadata" width="1280" height="720" poster="assets/tutorials/pixar-3d-tutorial-poster.jpg" aria-label="Watch the Pixar-inspired 3D ad production tutorial" aria-describedby="pixar-tutorial-description pixar-tutorial-meta">
+            <source src="assets/tutorials/pixar-3d-tutorial.mp4" type="video/mp4">
+            Your browser does not support embedded video. <a href="assets/tutorials/pixar-3d-tutorial.mp4">Open the Pixar / 3D tutorial</a>.
+          </video>
+          <a class="nw-tutorial-direct" href="assets/tutorials/pixar-3d-tutorial.mp4" target="_blank" rel="noopener noreferrer">Open 3D tutorial in a new tab</a>
+        </figure>
+      </div>
+      <div id="pixar-tutorial-magnific-panel" role="tabpanel" aria-labelledby="pixar-tutorial-magnific-tab" aria-describedby="pixar-magnific-description" hidden>
+        <figure>
+          <figcaption id="pixar-magnific-meta"><span>INSIDE MAGNIFIC SPACES</span><span>1 min 12 sec &middot; Narrated</span></figcaption>
+          <video class="nw-tutorial-player" controls playsinline preload="none" width="1920" height="1080" poster="assets/tutorials/magnific-spaces-tutorial-poster.jpg" aria-label="Watch the narrated Magnific Spaces tutorial" aria-describedby="pixar-magnific-description pixar-magnific-meta">
+            <source src="assets/tutorials/magnific-spaces-tutorial.mp4" type="video/mp4">
+            Your browser does not support embedded video. <a href="assets/tutorials/magnific-spaces-tutorial.mp4">Open the Magnific Spaces tutorial</a>.
+          </video>
+          <a class="nw-tutorial-direct" href="assets/tutorials/magnific-spaces-tutorial.mp4" target="_blank" rel="noopener noreferrer">Open Magnific tutorial in a new tab</a>
+        </figure>
+      </div>
+    </div>
   </div>
 </section>
 <section class="works section" id="works"><div aria-hidden="true" class="nw-swipe-note">SWIPE CAROUSELS ON MOBILE ↔</div><div class="section-title"><div><span class="kicker">PORTFOLIO LIBRARY</span><h2>Selected Edits</h2><span class="underline"></span></div><p>Browse projects by format, from long-form education and short-form social content to DTC ads, UGC, motion graphics, and static creatives.</p></div>
@@ -843,6 +869,53 @@ html.phone-view #ai-video-automation .nw-workflow-layout{grid-template-columns:m
 })();
 </script>
 
+<script>
+(() => {
+  'use strict';
+  const section = document.getElementById('pixar-3d-tutorial');
+  if (!section) return;
+  const tabs = [...section.querySelectorAll('.nw-tutorial-tabs [role="tab"]')];
+  const copies = [...section.querySelectorAll('[data-tutorial-copy]')];
+  const select = selected => {
+    tabs.forEach(tab => {
+      const active = tab === selected;
+      const panel = document.getElementById(tab.getAttribute('aria-controls'));
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panel.hidden = !active;
+      panel.querySelectorAll('video').forEach(video => {
+        if (!active) video.pause();
+        else if (video.preload === 'none') video.preload = 'metadata';
+      });
+    });
+    copies.forEach(copy => { copy.hidden = copy.dataset.tutorialCopy !== selected.dataset.tutorial; });
+  };
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      select(tabs[next]);
+      tabs[next].focus();
+    });
+  });
+  const syncHash = () => {
+    const hash = location.hash.slice(1);
+    const selected = tabs.find(tab => tab.id === hash || tab.getAttribute('aria-controls') === hash)
+      || (hash === section.id ? tabs[0] : null);
+    if (!selected) return;
+    select(selected);
+    requestAnimationFrame(() => section.scrollIntoView({block: 'start', behavior: 'instant'}));
+  };
+  window.addEventListener('hashchange', syncHash);
+  syncHash();
+})();
+</script>
 <script defer="" src="portfolio-media.js?v=20261007-thumbnails-tabs-clarity1"></script>
 </body></html>
 
