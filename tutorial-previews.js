@@ -6,6 +6,7 @@
   const saveData = Boolean(navigator.connection?.saveData);
   const dialog = document.getElementById('portfolio-video-dialog');
   const controllers = [];
+  let returnPosition = null;
 
   section.querySelectorAll('.nw-tutorial-player[data-preview-src]').forEach(player => {
     const panel = player.closest('[role="tabpanel"]');
@@ -122,6 +123,7 @@
         || typeof window.openPortfolioVideo !== 'function' || !dialog?.showModal) return;
       event.preventDefault();
       stop();
+      returnPosition = {left: window.scrollX, top: window.scrollY};
       dialog.classList.add('nw-tutorial-landscape');
       const fullPlayer = dialog.querySelector('video');
       if (fullPlayer) {
@@ -154,6 +156,13 @@
   dialog?.addEventListener('toggle', syncAll);
   dialog?.addEventListener('close', () => {
     dialog.classList.remove('nw-tutorial-landscape');
-    syncAll();
+    const position = returnPosition;
+    returnPosition = null;
+    if (position) {
+      requestAnimationFrame(() => {
+        window.scrollTo({...position, behavior: 'instant'});
+        syncAll();
+      });
+    } else syncAll();
   });
 })();
