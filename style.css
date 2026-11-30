@@ -4040,3 +4040,18 @@ body#top #clients .nw-client-wide-brand-art img {
 @media(max-width:480px){#pixar-3d-tutorial .nw-tutorial-player{border-radius:13px}#pixar-3d-tutorial .nw-tutorial-tabs{width:100%;gap:3px}#pixar-3d-tutorial .nw-tutorial-tabs button{flex:1;padding:10px 8px;font-size:12px}}
 html.phone-view #pixar-3d-tutorial .nw-tutorial-layout{grid-template-columns:minmax(0,1fr);gap:28px}
 @media(prefers-reduced-motion:reduce){#pixar-3d-tutorial [role="tabpanel"],#pixar-3d-tutorial .nw-tutorial-details{animation:none}#pixar-3d-tutorial .nw-tutorial-tabs button{transition:none}}
+
+/* Moving tutorial covers use the same controls as the AI workflow preview. */
+#pixar-3d-tutorial .nw-tutorial-preview-wrap{position:relative;width:100%;min-width:0}
+#pixar-3d-tutorial .nw-tutorial-preview-link{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;border:1px solid #ffffff30;border-radius:16px;background:#11171c;color:var(--white);text-decoration:none}
+#pixar-3d-tutorial .nw-tutorial-preview-link>img,#pixar-3d-tutorial .nw-tutorial-motion{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain}
+#pixar-3d-tutorial .nw-tutorial-motion{opacity:0;pointer-events:none;transition:opacity .25s ease}
+#pixar-3d-tutorial .nw-tutorial-preview-link.nw-is-playing .nw-tutorial-motion{opacity:1}
+#pixar-3d-tutorial .nw-tutorial-preview-link:hover{border-color:var(--lime)}
+#pixar-3d-tutorial .nw-tutorial-preview-control{position:absolute;z-index:3;left:12px;bottom:12px;border:1px solid #ffffff60;border-radius:99px;background:#101510e8;color:#fff;padding:8px 12px;font:600 11px/1.3 'Space Grotesk',sans-serif;cursor:pointer}
+#pixar-3d-tutorial .nw-tutorial-preview-hint{position:absolute;z-index:2;right:12px;bottom:12px;border:1px solid #ffffff40;border-radius:99px;background:#101510df;color:#f5f6f5;padding:8px 12px;font:600 10px/1.3 'Space Grotesk',sans-serif;letter-spacing:.04em;pointer-events:none}
+#pixar-3d-tutorial .nw-tutorial-preview-control:focus-visible,#pixar-3d-tutorial .nw-tutorial-preview-link:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.video-dialog.nw-tutorial-landscape{width:min(1000px,94vw)}
+.video-dialog.nw-tutorial-landscape video{aspect-ratio:16/9;height:auto;max-height:72dvh}
+@media(max-width:480px){#pixar-3d-tutorial .nw-tutorial-preview-link{border-radius:13px}#pixar-3d-tutorial .nw-tutorial-preview-control,#pixar-3d-tutorial .nw-tutorial-preview-hint{bottom:7px;font-size:9px;padding:6px 8px}#pixar-3d-tutorial .nw-tutorial-preview-control{left:7px}#pixar-3d-tutorial .nw-tutorial-preview-hint{right:7px}}
+@media(prefers-reduced-motion:reduce){#pixar-3d-tutorial .nw-tutorial-motion{transition:none}}
